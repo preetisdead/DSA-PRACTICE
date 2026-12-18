@@ -1,5 +1,6 @@
 class Solution {
-    public int minSubArrayLen(int target, int[] nums) {
+    public int minSubArrayLen(int target, int[] nums)
+      {
         int res=Integer.MAX_VALUE;
         int sum=0,high=0,low=0;
         while(high<nums.length){
